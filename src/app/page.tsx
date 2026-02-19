@@ -27,13 +27,13 @@ export default function SitePage() {
     >
       <div id="nav" data-section="nav">
         <NavbarLayoutFloatingInline
-          navItems={[{ name: "About", id: "about" }, { name: "Fragrances", id: "fragrances" }, { name: "Testimonials", id: "testimonials" }, { name: "FAQ", id: "faq" }]}
+          navItems={[{ name: "Home", id: "/" }, { name: "Blog", id: "/blog" }, { name: "Shop", id: "/shop" }]}
           brandName="Zapah"
-          button={{ text: "Shop Now", href: "#fragrances" }}
+          button={{ text: "Shop Now", href: "/shop" }}
           className="py-4 px-6 md:px-10 lg:px-14"
           navItemClassName="text-lg font-medium"
           buttonClassName="px-6 py-3 text-lg"
-          logoHref="#"
+          logoHref="/"
         />
       </div>
 
@@ -41,7 +41,7 @@ export default function SitePage() {
         <HeroLogoBillboard
           logoText="Zapah"
           description="Discover the art of fragrance with Zapah, where every scent tells a unique story. Handcrafted perfumes designed to evoke emotion and elevate your presence."
-          buttons={[{ text: "Explore Collection", href: "#fragrances" }, { text: "Our Story", href: "#about" }]}
+          buttons={[{ text: "Explore Collection", href: "#products" }, { text: "Our Story", href: "#about" }]}
           background={{ variant: 'sparkles-gradient' }}
           imageSrc="https://img.b2bpic.net/free-photo/ecofriendly-beauty-product_23-2150669104.jpg"
           imageAlt="Elegant perfume bottles in soft, golden light"
@@ -165,9 +165,9 @@ export default function SitePage() {
       <div id="footer" data-section="footer">
         <FooterBaseReveal
           columns={[
-            { title: "Shop", items: [{ label: "All Fragrances", href: "#fragrances" }, { label: "New Arrivals", href: "#products" }, { label: "Best Sellers", href: "#products" }] },
-            { title: "Company", items: [{ label: "About Us", href: "#about" }, { label: "Our Story", href: "#about" }, { label: "Contact", href: "#contact" }] },
-            { title: "Support", items: [{ label: "FAQ", href: "#faq" }, { label: "Shipping", href: "#" }, { label: "Returns", href: "#" }] }
+            { title: "Shop", items: [{ label: "All Fragrances", href: "/shop" }, { label: "New Arrivals", href: "/shop" }, { label: "Best Sellers", href: "/shop" }] },
+            { title: "Company", items: [{ label: "About Us", href: "/#about" }, { label: "Our Story", href: "/#about" }, { label: "Contact", href: "/#contact" }] },
+            { title: "Support", items: [{ label: "FAQ", href: "/#faq" }, { label: "Shipping", href: "#" }, { label: "Returns", href: "#" }] }
           ]}
           copyrightText="© 2024 Zapah. All rights reserved."
           ariaLabel="Footer Navigation"
