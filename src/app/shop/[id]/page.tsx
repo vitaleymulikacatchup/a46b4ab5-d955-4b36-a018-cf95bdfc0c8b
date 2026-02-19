@@ -100,7 +100,6 @@ export default function ProductPage({ params }: ProductPageProps) {
                            columns={[{ "title": "Shop", "items": [{ "label": "All Fragrances", "href": "#fragrances" }, { "label": "New Arrivals", "href": "#products" }, { "label": "Best Sellers", "href": "#products" }] }, { "title": "Company", "items": [{ "label": "About Us", "href": "#about" }, { "label": "Our Story", "href": "#about" }, { "label": "Contact", "href": "#contact" }] }, { "title": "Support", "items": [{ "label": "FAQ", "href": "#faq" }, { "label": "Shipping", "href": "#" }, { "label": "Returns", "href": "#" }] }]}
                            copyrightText="© 2024 Zapah. All rights reserved."
                            ariaLabel="Footer Navigation"
-                           useInvertedBackground={false}
                            wrapperClassName="mt-10 md:mt-16 lg:mt-24"
                            footerClassName="bg-background py-10"
                         />
@@ -152,7 +151,6 @@ export default function ProductPage({ params }: ProductPageProps) {
                            columns={[{ "title": "Shop", "items": [{ "label": "All Fragrances", "href": "#fragrances" }, { "label": "New Arrivals", "href": "#products" }, { "label": "Best Sellers", "href": "#products" }] }, { "title": "Company", "items": [{ "label": "About Us", "href": "#about" }, { "label": "Our Story", "href": "#about" }, { "label": "Contact", "href": "#contact" }] }, { "title": "Support", "items": [{ "label": "FAQ", "href": "#faq" }, { "label": "Shipping", "href": "#" }, { "label": "Returns", "href": "#" }] }]}
                            copyrightText="© 2024 Zapah. All rights reserved."
                            ariaLabel="Footer Navigation"
-                           useInvertedBackground={false}
                            wrapperClassName="mt-10 md:mt-16 lg:mt-24"
                            footerClassName="bg-background py-10"
                         />
@@ -228,7 +226,6 @@ export default function ProductPage({ params }: ProductPageProps) {
                        columns={[{ "title": "Shop", "items": [{ "label": "All Fragrances", "href": "#fragrances" }, { "label": "New Arrivals", "href": "#products" }, { "label": "Best Sellers", "href": "#products" }] }, { "title": "Company", "items": [{ "label": "About Us", "href": "#about" }, { "label": "Our Story", "href": "#about" }, { "label": "Contact", "href": "#contact" }] }, { "title": "Support", "items": [{ "label": "FAQ", "href": "#faq" }, { "label": "Shipping", "href": "#" }, { "label": "Returns", "href": "#" }] }]}
                        copyrightText="© 2024 Zapah. All rights reserved."
                        ariaLabel="Footer Navigation"
-                       useInvertedBackground={false}
                        wrapperClassName="mt-10 md:mt-16 lg:mt-24"
                        footerClassName="bg-background py-10"
                     />
